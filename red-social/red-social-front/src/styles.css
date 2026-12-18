@@ -1,9 +1,9 @@
 :root {
   /* Colores principales */
-  --color-primary: #0064e0;
-  --color-primary-hover: #0054bd;
-  --color-primary-active: #00439a;
-  --color-primary-light: #e8f1ff;
+  --color-primary: #3892ff;
+  --color-primary-hover: #267fe8;
+  --color-primary-active: #176ccc;
+  --color-primary-light: #eaf3ff;
 
   --color-secondary: #6c757d;
   --color-secondary-hover: #5c636a;
@@ -67,7 +67,7 @@
   --shadow-sm: 0 1px 2px rgba(33, 37, 41, 0.08);
   --shadow-md: 0 4px 12px rgba(33, 37, 41, 0.12);
   --shadow-lg: 0 12px 32px rgba(33, 37, 41, 0.16);
-  --focus-ring: 0 0 0 0.25rem rgba(0, 100, 224, 0.25);
+  --focus-ring: 0 0 0 0.25rem rgba(56, 146, 255, 0.25);
 
   --container-max-width: 1200px;
   --transition-base: 150ms ease-in-out;
@@ -321,7 +321,7 @@ button:disabled,
   align-items: flex-end;
   height: 100vh;
   padding: clamp(2rem, 7vw, 6rem);
-  background: linear-gradient(145deg, var(--color-primary), var(--color-primary-hover));
+  background: #3892ff;
   color: var(--color-white);
 }
 
@@ -521,7 +521,7 @@ button:disabled,
   border-radius: var(--radius-md);
 }
 
-.alert-primary { background: var(--color-primary-light); border-color: #b6d4fe; color: #084298; }
+.alert-primary { background: var(--color-primary-light); border-color: #b7d7ff; color: #174b84; }
 .alert-success { background: var(--color-success-light); border-color: #badbcc; color: #0f5132; }
 .alert-info { background: var(--color-info-light); border-color: #b6effb; color: #055160; }
 .alert-warning { background: var(--color-warning-light); border-color: #ffecb5; color: #664d03; }
