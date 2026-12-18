@@ -1,0 +1,35 @@
+<aside class="feed-aside" aria-label="Sugerencias y destacados">
+  <section class="aside-card">
+    <h2 class="aside-card__title">Cuentas para seguir</h2>
+    <ul class="suggested-list">
+      @for (account of suggestedAccounts; track account.id) {
+        <li class="suggested-item">
+          <div class="suggested-item__info">
+            <div class="suggested-item__avatar" aria-hidden="true">
+              {{ account.initial }}
+            </div>
+            <div>
+              <p class="suggested-item__name">{{ account.name }}</p>
+              <p class="suggested-item__subtitle">{{ account.subtitle }}</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="suggested-item__btn"
+            (click)="toggleFollow(account)"
+          >
+            {{ account.isFollowing ? 'Siguiendo' : 'Seguir' }}
+          </button>
+        </li>
+      }
+    </ul>
+  </section>
+
+  <section class="aside-card aside-card--promo">
+    <h2 class="aside-card__title">Dale otra vida a tus libros</h2>
+    <p class="aside-card__text">
+      Compra y vende de segunda mano en la comunidad.
+    </p>
+    <a href="#" class="aside-card__cta">Ver libros ↗</a>
+  </section>
+</aside>

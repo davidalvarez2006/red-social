@@ -1,0 +1,58 @@
+<div class="feed-list">
+  @for (post of posts; track post.id) {
+    <article class="post-card">
+      <header class="post-card__header">
+        <div class="post-card__avatar" aria-hidden="true">
+          {{ post.userInitial }}
+        </div>
+        <div class="post-card__author">
+          <h2 class="post-card__name">{{ post.userName }}</h2>
+          <p class="post-card__meta">{{ post.location }}</p>
+        </div>
+      </header>
+
+      @if (post.photoPath) {
+        <img
+          class="post-card__image"
+          [src]="post.photoPath"
+          [alt]="post.photoAlt || 'Imagen de publicación de ' + post.userName"
+        />
+      } @else {
+        <p class="post-card__text-only">{{ post.description }}</p>
+      }
+
+      <div class="post-card__body">
+        <div class="post-card__actions">
+          <button
+            type="button"
+            class="post-card__action-btn"
+            [class.post-card__action-btn--active]="post.isLiked"
+            (click)="toggleLike(post)"
+            [attr.aria-label]="post.isLiked ? 'Quitar me gusta' : 'Dar me gusta'"
+          >
+            {{ post.isLiked ? '♥' : '♡' }}
+          </button>
+          <button
+            type="button"
+            class="post-card__action-btn"
+            aria-label="Ver comentarios"
+          >
+            💬
+          </button>
+        </div>
+
+        <p class="post-card__stats">
+          <strong>{{ post.likesCount }} Me gusta</strong>
+          <span aria-hidden="true">·</span>
+          <span>{{ post.commentsCount }} comentarios</span>
+        </p>
+
+        @if (post.photoPath) {
+          <p class="post-card__description">{{ post.description }}</p>
+        }
+
+        <time class="post-card__date">{{ post.publicationDate }}</time>
+      </div>
+    </article>
+  }
+</div>
