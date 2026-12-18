@@ -1,0 +1,65 @@
+<main class="auth-page">
+  <section class="auth-page__intro" aria-labelledby="auth-brand-title">
+    <div class="auth-page__intro-content">
+      <p class="auth-page__eyebrow">Red social</p>
+      <h1 id="auth-brand-title" class="auth-page__brand">hello world.</h1>
+      <p class="auth-page__tagline">
+        Comparte ideas, descubre personas y mantente cerca de lo que te inspira.
+      </p>
+    </div>
+  </section>
+
+  <section class="auth-page__panel" aria-labelledby="login-title">
+    <div class="auth-card">
+      <header class="auth-card__header">
+        <h2 id="login-title">Iniciar sesión</h2>
+      </header>
+
+      <form class="auth-form">
+        <div class="auth-form__field">
+          <label class="form-label auth-form__label" for="login-email">Correo electrónico</label>
+          <input
+            class="form-control auth-form__input"
+            id="login-email"
+            type="text"
+            autocomplete="email"
+            placeholder="nombre@ejemplo.com"
+          />
+        </div>
+
+        <div class="auth-form__field">
+          <div class="auth-form__label-row">
+            <label class="form-label auth-form__label" for="login-password">Contraseña</label>
+            <a class="auth-form__link" href="#" aria-label="Recuperar contraseña">¿La olvidaste?</a>
+          </div>
+          <div class="auth-form__password">
+            <input
+              class="form-control auth-form__input"
+              id="login-password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Introduce tu contraseña"
+            />
+            <button class="auth-form__password-toggle" type="button" aria-label="Mostrar contraseña">
+              Ver
+            </button>
+          </div>
+        </div>
+
+        <label class="form-check auth-form__remember">
+          <input class="form-check-input" type="checkbox" />
+          <span>Mantener la sesión iniciada</span>
+        </label>
+
+        <button class="btn btn-primary btn-lg auth-form__submit" type="button" routerLink="/feed">
+          Iniciar sesión
+        </button>
+      </form>
+
+      <footer class="auth-card__footer">
+        <span>¿Todavía no tienes cuenta?</span>
+        <a routerLink="/registro">Crear cuenta</a>
+      </footer>
+    </div>
+  </section>
+</main>
