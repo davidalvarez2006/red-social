@@ -2,8 +2,28 @@
   <app-sidebar />
 
   <main class="feed-main">
-    <section class="feed-main__content" aria-labelledby="feed-title">
-      <h1 id="feed-title">Para ti</h1>
-    </section>
+    <div class="feed-main__content">
+      <div class="feed-grid">
+        <section class="feed-column" aria-labelledby="feed-title">
+          <header class="feed-header">
+            <div class="feed-header__text">
+              <h1 id="feed-title">Para ti</h1>
+              <p class="feed-header__subtitle">Cuentas que sigues</p>
+            </div>
+            <button
+              type="button"
+              class="feed-header__action"
+              aria-label="Nueva publicación"
+            >
+              +
+            </button>
+          </header>
+
+          <app-feed-posts />
+        </section>
+
+        <app-feed-aside class="feed-grid__aside" />
+      </div>
+    </div>
   </main>
 </div>
