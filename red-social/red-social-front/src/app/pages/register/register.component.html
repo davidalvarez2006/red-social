@@ -1,0 +1,79 @@
+<main class="auth-page">
+  <section class="auth-page__intro" aria-labelledby="auth-brand-title">
+    <div class="auth-page__intro-content">
+      <p class="auth-page__eyebrow">Red social</p>
+      <h1 id="auth-brand-title" class="auth-page__brand">hello world.</h1>
+      <p class="auth-page__tagline">
+        Comparte ideas, descubre personas y mantente cerca de lo que te inspira.
+      </p>
+    </div>
+  </section>
+
+  <section class="auth-page__panel" aria-labelledby="register-title">
+    <div class="auth-card">
+      <header class="auth-card__header">
+        <h2 id="register-title">Crear cuenta</h2>
+      </header>
+
+      <form class="auth-form" aria-labelledby="register-title">
+        <div class="auth-form__field">
+          <label class="form-label auth-form__label" for="register-name">Nombre</label>
+          <input
+            class="form-control auth-form__input"
+            id="register-name"
+            type="text"
+            autocomplete="name"
+            placeholder="Tu nombre"
+          />
+        </div>
+
+        <div class="auth-form__field">
+          <label class="form-label auth-form__label" for="register-username">Nombre de usuario</label>
+          <input
+            class="form-control auth-form__input"
+            id="register-username"
+            type="text"
+            autocomplete="username"
+            placeholder="Elige un nombre de usuario"
+          />
+        </div>
+
+        <div class="auth-form__field">
+          <label class="form-label auth-form__label" for="register-email">Correo electrónico</label>
+          <input
+            class="form-control auth-form__input"
+            id="register-email"
+            type="text"
+            autocomplete="email"
+            placeholder="nombre@ejemplo.com"
+          />
+        </div>
+
+        <div class="auth-form__field">
+          <label class="form-label auth-form__label" for="register-password">Contraseña</label>
+          <input
+            class="form-control auth-form__input"
+            id="register-password"
+            type="password"
+            autocomplete="new-password"
+            placeholder="Crea una contraseña"
+          />
+        </div>
+
+        <label class="form-check auth-form__remember">
+          <input class="form-check-input" type="checkbox" />
+          <span>Acepto las condiciones de uso y la política de privacidad</span>
+        </label>
+
+        <button class="btn btn-primary btn-lg auth-form__submit" type="button" routerLink="/feed">
+          Crear cuenta
+        </button>
+      </form>
+
+      <footer class="auth-card__footer">
+        <span>¿Ya tienes una cuenta?</span>
+        <a routerLink="/login">Iniciar sesión</a>
+      </footer>
+    </div>
+  </section>
+</main>
